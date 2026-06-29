@@ -1,0 +1,1 @@
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\csc.exe /target:winexe /r:System.Net.Http.dll /win32icon:fast-forward.ico GetMX.cs
